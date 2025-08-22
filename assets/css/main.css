@@ -64,7 +64,7 @@ Version: 1.0.0
 /*------------------- 1.2. Variable-------------------*/
 :root {
   --theme-color: #002F49;
-  --theme-color2: #FCBF4A;
+  --theme-color2: #d31b1b;
   --theme-color3: #D62829;
   --title-color: #1E1E1E;
   --body-color: #EBEBEB;
@@ -1376,7 +1376,11 @@ textarea.is-invalid {
   border-radius: 20px;
   border: none;
   background-color: var(--theme-color2);
-  color: var(--title-color);
+  color: white;
+      height: 58px;
+    max-height: 74px;
+    max-width: 175px;
+    width: 217px;
   /* Small devices */
 }
 .et-btn.style4:hover {
@@ -1920,7 +1924,7 @@ textarea.is-invalid {
   color: var(--theme-color3);
 }
 .section-title h6.subtitle.theme-color2:before {
-  background-color: var(--theme-color2);
+  background-color: #002f49;
 }
 .section-title h6.subtitle.theme-color-transparent {
   color: var(--white-color);
@@ -2471,7 +2475,7 @@ textarea.is-invalid {
 }
 
 .bg-theme-color2 {
-  background: var(--theme-color2) !important;
+  background: #879ab645;
 }
 
 .bg-theme-color3 {
@@ -3883,7 +3887,7 @@ textarea.is-invalid {
   text-align: center;
   margin-right: 10px;
   background: rgba(255, 255, 255, 0.0745098039);
-  color: var(--theme-color2);
+  color: #ffffff;
   border-radius: 50%;
   -webkit-border-radius: 50%;
   -moz-border-radius: 50%;
@@ -4070,7 +4074,7 @@ textarea.is-invalid {
   text-transform: capitalize;
 }
 .main-menu a:hover, .main-menu a.active {
-  color: var(--theme-color2);
+  color: #d31b1b;
 }
 .main-menu > ul > li {
   margin: 0 22px;
@@ -4291,7 +4295,7 @@ textarea.is-invalid {
   display: block;
   height: 2px;
   width: 10px;
-  background: var(--title-color);
+  background: #ffffff;
   margin: auto;
   transition: 0.4s;
 }
@@ -4562,9 +4566,9 @@ textarea.is-invalid {
   line-height: 36px;
   margin-left: 5px;
   text-align: center;
-  background-color: var(--theme-color2);
+  background-color: #45729e;;
   color: var(--theme-color);
-  border: 1px solid var(--theme-color2);
+  border: #45729e;;
   border-radius: 50%;
   -webkit-border-radius: 50%;
   -moz-border-radius: 50%;
@@ -6293,7 +6297,7 @@ textarea.is-invalid {
   text-align: center;
   width: 180px;
   height: 180px;
-  background: #FCBF4A;
+  background: #7b8f9b;
   border-radius: 50%;
   border: 5px solid var(--white-color);
   padding-top: 20px;
@@ -6862,8 +6866,8 @@ textarea.is-invalid {
   height: 56px;
   line-height: 36px;
   text-align: center;
-  background-color: var(--theme-color2);
-  border: 1px solid var(--theme-color2);
+  background-color: #002f49;
+  border: #002f49;
   z-index: 5;
   border-radius: 50%;
   -webkit-border-radius: 50%;
@@ -6896,8 +6900,8 @@ textarea.is-invalid {
   line-height: 36px;
   text-align: center;
   z-index: 5;
-  background: var(--theme-color2);
-  border: 1px solid var(--theme-color2);
+  background: #002f49;
+  border: #002f49;
   transition: all 0.4s ease;
   -webkit-transition: all 0.4s ease;
   -moz-transition: all 0.4s ease;
