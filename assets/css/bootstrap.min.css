@@ -7970,6 +7970,8 @@ textarea.form-control-lg {
 .mx-auto {
   margin-right: auto !important;
   margin-left: auto !important;
+      margin-top: 70px;
+    margin-bottom: 0px;
 }
 
 .my-0 {
