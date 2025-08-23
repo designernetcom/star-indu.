@@ -187,8 +187,8 @@
    <header class="et-header header-layout1">
       <div class="sticky-wrapper">
          <!-- Main Menu Area -->
-         <div class="container-fluid">
-            <div class="menu-area">
+         <div class="container-fluid" style="    background: var(--body-color);">
+            <div class="menu-area" style="background: var(--body-color);">
                <div class="row align-items-center justify-content-between">
                   <div class="col-auto">
                      <div class="site-logo">
@@ -296,7 +296,7 @@
     </div>
 
     <!--  About Section S T A R T   -->
-<section class="about-section space pb-0 fix">
+<section class="about-section space pb-0 fix" style="    padding-top: 10px;">
     <div class="about-container-wrapper style2">
         <div class="container">
             <div class="row gy-30 gx-80">
@@ -379,13 +379,18 @@
                             <div class="col-lg-12">
                                 <div class="checklist-wrapper wow fadeInUp" data-wow-delay="0.5s">
                                     <ul class="checklist">
-                                        <li><img src="assets/img/icon/checkDouble.svg" alt="icon"> Compliant with ISO 9001:2015 Standards</li>
+                                        <li>
+                                            <img src="assets/img/icon/checkDouble.svg" alt="icon" 
+                                                style="width:20px; filter: brightness(0) saturate(100%) invert(12%) sepia(12%) saturate(2249%) hue-rotate(163deg) brightness(95%) contrast(96%);">
+                                            Compliant with ISO 9001:2015 Standards
+                                        </li>
+                                        </ul>
+
+                                    <ul class="checklist">
+                                        <li><img src="assets/img/icon/checkDouble.svg" alt="icon"  style="width:20px; filter: brightness(0) saturate(100%) invert(12%) sepia(12%) saturate(2249%) hue-rotate(163deg) brightness(95%) contrast(96%);"> Advanced Manufacturing Facilities</li>
                                     </ul>
                                     <ul class="checklist">
-                                        <li><img src="assets/img/icon/checkDouble.svg" alt="icon"> Advanced Manufacturing Facilities</li>
-                                    </ul>
-                                    <ul class="checklist">
-                                        <li><img src="assets/img/icon/checkDouble.svg" alt="icon"> Customer-Centric & Reliable Service</li>
+                                        <li><img src="assets/img/icon/checkDouble.svg" alt="icon"  style="width:20px; filter: brightness(0) saturate(100%) invert(12%) sepia(12%) saturate(2249%) hue-rotate(163deg) brightness(95%) contrast(96%);"> Customer-Centric & Reliable Service</li>
                                     </ul>
                                 </div>
                             </div>
@@ -436,7 +441,7 @@
 
 
     <!--  Work Process Section Start   -->
-      <section class="work-process-section space pb-0 fix">
+      <section class="work-process-section space pb-0 fix" style="    padding-top: 40px;">
          <div class="container-fluid">
             <div class="work-process-container-wrapper style1 space bg-theme-color2 border-radius">
                <div class="container">
@@ -699,11 +704,60 @@
 
 
 
-               <section class="testimonial-section space pt-0 fix">
+
+
+
+
+<style>
+   /* Section ki default padding/margin kam kar di */
+.space {
+  padding-top: 40px !important;
+    padding-bottom: 10px !important;
+}
+
+.section-title {
+  margin-bottom: 20px !important;
+}
+
+.mb-40 {
+  margin-bottom: 20px !important;
+}
+
+.pb-640 {
+    padding-bottom: 0px !important; /* Pehle bahut jyada tha */
+}
+/* Products Section Background */
+.product-section {
+  background: url("https://t3.ftcdn.net/jpg/03/30/66/16/360_F_330661653_8aWWlrQNSOVe6IYycBSb0CdAYI0QyB4x.jpg") no-repeat center center/cover;
+  padding: 60px 0;
+}
+
+/* Testimonials Section Background */
+.testimonial-section {
+  /* background: url("https://img.freepik.com/photos-premium/mur-metal-lumiere-qui-brille-dessus_800563-10721.jpg") no-repeat center center/cover; */
+  padding: 80px 0;
+}
+
+/* Customers Section Background */
+.customer-section {
+  /* background: url("https://images.pexels.com/photos/1381938/pexels-photo-1381938.jpeg?cs=srgb&dl=pexels-shockphoto-1381938.jpg&fm=jpg") no-repeat center center/cover; */
+  padding: 50px 0;
+  border-radius: 20px; /* optional rounded look */
+}
+
+</style>
+
+
+
+
+      <!-- <div class="brand-slider-section">
+         <div class="container-fluid">
+            <div class="brand-slider-wrapper style1 space border-radius fix pb-640  bg-theme-color3"> -->
+               <section class="testimonial-section space pt-0 fix" style="        margin-bottom: -24px;">
    <div class="testimonial-wrapper style1">
-      <div class="container">
+      <div class="container" style="    padding-bottom: 0px;">
          <div class="section-title d-flex flex-column justify-content-center mb-40">
-            <h6 class="subtitle theme-color2 text-center mxw-181px mx-auto wow fadeInUp" data-wow-delay="0.3s" style="color: white;">Clients Testimonials</h6>
+            <h6 class="subtitle theme-color2 text-center mxw-181px mx-auto wow fadeInUp" data-wow-delay="0.3s" style="color: #48608c;">Clients Testimonials</h6>
             <!-- <h2 class="title text-white mxw-750px text-center mx-auto wow fadeInUp" data-wow-delay="0.6s">
                What Our Clients Say
             </h2> -->
@@ -728,7 +782,9 @@
                                  <h6>— Suraj Jain</h6>
                               </div>
                            </div>
-                           <div class="icon"><img src="assets/img/icon/quote.svg" alt="icon"></div>
+                                                      <div class="icon">
+  <img src="assets/img/icon/quote.svg" alt="icon" style="filter: brightness(0) saturate(100%) invert(12%) sepia(12%) saturate(2249%) hue-rotate(163deg) brightness(95%) contrast(96%);">
+</div>
                         </div>
                      </div>
                   </div>
@@ -747,7 +803,9 @@
                                  <h6>— Chetan Patil</h6>
                               </div>
                            </div>
-                           <div class="icon"><img src="assets/img/icon/quote.svg" alt="icon"></div>
+                                                     <div class="icon">
+  <img src="assets/img/icon/quote.svg" alt="icon" style="filter: brightness(0) saturate(100%) invert(12%) sepia(12%) saturate(2249%) hue-rotate(163deg) brightness(95%) contrast(96%);">
+</div>
                         </div>
                      </div>
                   </div>
@@ -766,7 +824,9 @@
                                  <h6>— Mohit Shaha</h6>
                               </div>
                            </div>
-                           <div class="icon"><img src="assets/img/icon/quote.svg" alt="icon"></div>
+                                                      <div class="icon">
+  <img src="assets/img/icon/quote.svg" alt="icon" style="filter: brightness(0) saturate(100%) invert(12%) sepia(12%) saturate(2249%) hue-rotate(163deg) brightness(95%) contrast(96%);">
+</div>
                         </div>
                      </div>
                   </div>
@@ -792,10 +852,114 @@
                         <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
                     </svg>
                 </button>
-
       </div>
    </div>
 </section>
+
+
+
+
+
+
+
+
+               <!-- <section class="testimonial-section space pt-0 fix" style="    padding-bottom: 15px;">
+   <div class="testimonial-wrapper style1">
+      <div class="container"  style="margin-top: 65px;">
+         <div class="section-title d-flex flex-column justify-content-center mb-40" >
+            <h6 class="subtitle theme-color2 text-center mxw-181px mx-auto wow fadeInUp" data-wow-delay="0.3s" style="color: white;">Clients Testimonials</h6> -->
+            <!-- <h2 class="title text-white mxw-750px text-center mx-auto wow fadeInUp" data-wow-delay="0.6s">
+               What Our Clients Say
+            </h2> -->
+         <!-- </div>
+
+         <div class="slider-area testimonialSliderOne">
+            <div class="swiper et-slider" id="testimonialSliderOne"
+               data-slider-options='{"loop": true,"breakpoints":{"0":{"slidesPerView":1},"576":{"slidesPerView":1,"centeredSlides":true},"768":{"slidesPerView":1},"992":{"slidesPerView":2},"1200":{"slidesPerView":2}}}'>
+               <div class="swiper-wrapper"> -->
+
+                  <!-- Testimonial 1 -->
+                  <!-- <div class="swiper-slide">
+                     <div class="testimonial_card style1">
+                        <div class="testimonial_body">
+                           <p>
+                              “Star Industries has been a great supplier to work with, and we appreciate the quality of the products they provide. We will look to continue developing the relationship moving forward.”
+                           </p>
+                        </div>
+                        <div class="testimonial_footer">
+                           <div class="fancy-box style1">
+                              <div class="item">
+                                 <h6>— Suraj Jain</h6>
+                              </div>
+                           </div>
+                           <div class="icon"><img src="assets/img/icon/quote.svg" alt="icon"></div>
+                        </div>
+                     </div>
+                  </div> -->
+
+                  <!-- Testimonial 2 -->
+                  <!-- <div class="swiper-slide">
+                     <div class="testimonial_card style1">
+                        <div class="testimonial_body">
+                           <p>
+                              “High level of quality and responsiveness to customer needs.” <br><br><br>
+                           </p>
+                        </div>
+                        <div class="testimonial_footer">
+                           <div class="fancy-box style1">
+                              <div class="item">
+                                 <h6>— Chetan Patil</h6>
+                              </div>
+                           </div>
+                           <div class="icon"><img src="assets/img/icon/quote.svg" alt="icon"></div>
+                        </div>
+                     </div>
+                  </div> -->
+
+                  <!-- Testimonial 3 -->
+                  <!-- <div class="swiper-slide">
+                     <div class="testimonial_card style1">
+                        <div class="testimonial_body">
+                           <p>
+                              “Star Industries has always delivered a quality product on the contracted date. They are professional in their approach to current and future business.”
+                           </p>
+                        </div>
+                        <div class="testimonial_footer">
+                           <div class="fancy-box style1">
+                              <div class="item">
+                                 <h6>— Mohit Shaha</h6>
+                              </div>
+                           </div>
+                           <div class="icon"><img src="assets/img/icon/quote.svg" alt="icon"></div>
+                        </div>
+                     </div>
+                  </div>
+
+               </div>
+            </div>
+         </div> -->
+
+         <!-- <button data-slider-prev="#testimonialSliderOne"
+                class="slider-arrow style2 slider-prev d-xl-block d-none"> -->
+                <!-- White Arrow SVG -->
+                <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" 
+                        viewBox="0 0 24 24" fill="white">
+                    <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+                </svg>
+        </button> -->
+
+                <!-- <button data-slider-next="#testimonialSliderOne"
+                    class="slider-arrow style2 slider-next d-xl-block d-none"> -->
+                    <!-- White Right Arrow SVG -->
+                    <!-- <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" 
+                            viewBox="0 0 24 24" fill="white">
+                        <path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/>
+                    </svg>
+                </button>
+
+      </div>
+   </div>
+</section> -->
 
 
 
@@ -879,68 +1043,11 @@
     </div> -->
 
     <!--  Brand Slider Section S T A R T   -->
-<div class="brand-slider-section">
-    <div class="container-fluid">
-        <div class="brand-slider-wrapper style1 border-radius fix bg-theme-color3">
-            <h2 class="text-white text-center mb-4">Valuable Customers</h2>
-            <div class="slider-area">
-                <div class="container">
-                    <div class="swiper et-slider" id="brandSliderOne"
-                        data-slider-options='{"loop": true,"breakpoints":{"0":{"slidesPerView":2},"576":{"slidesPerView":2,"centeredSlides":true},"768":{"slidesPerView":3},"992":{"slidesPerView":4},"1200":{"slidesPerView":5}}}'>
-                        <div class="swiper-wrapper">
-                            <div class="swiper-slide">
-                                <div class="brand-logo">
-                                    <img src="assets/img/a13.jpg" alt="logo">
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="brand-logo">
-                                    <img src="assets/img/a14.jpg" alt="logo">
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="brand-logo">
-                                    <img src="assets/img/a15.jpg" alt="logo">
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="brand-logo">
-                                    <img src="assets/img/a16.jpg" alt="logo">
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="brand-logo">
-                                    <img src="assets/img/a17.jpg" alt="logo">
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="brand-logo">
-                                    <img src="assets/img/a18.jpg" alt="logo">
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="brand-logo">
-                                    <img src="assets/img/a19.jpg" alt="logo">
-                                </div>
-                            </div>
-                            <div class="swiper-slide">
-                                <div class="brand-logo">
-                                    <img src="assets/img/a20.jpg" alt="logo">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-<style>
-    .brand-slider-wrapper {
-    padding-bottom: 80px;
-    padding-top: 80px;
-}
-</style>
+
+
+<!-- Our Products Section Start -->
+
+<!-- Our Products Section End -->
 
     <!--  Team Member Section S T A R T   -->
     <!-- <section class="team-member-section space pt-0 fix mt-n560">
@@ -1022,7 +1129,7 @@
     <!-- Faq Section    S T A R T -->
 <section class="faq-section fix">
     <div class="container-fluid">
-        <div class="faq-container-wrapper space style2 pt-0">
+        <div class="faq-container-wrapper space style2 pt-0" style="    padding-bottom: 50px;">
             <div class="container">
                 <div class="faq-wrapper style2">
                     <div class="row gy-5">
@@ -1116,7 +1223,7 @@
                         </div>
 
                         <!-- FAQ Image -->
-                        <div class="col-xl-5">
+                        <div class="col-xl-5" style="    margin-top: 30px;">
                             <div class="faq-thumb">
                                 <img src="assets/img/faq/faqThumb2_1.jpg" alt="Star Industries FAQ">
                             </div>
@@ -1128,6 +1235,78 @@
         </div>
     </div>
 </section>
+
+
+
+
+<!-- Our Products Section End -->
+
+<style>
+.customer-section {
+  text-align: center;
+  /* margin: 40px 0; */
+  overflow: hidden;
+  position: relative;
+}
+
+.customer-section h3 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.customer-slider {
+  display: flex;
+  width: calc(150px * 16); /* total images ka width */
+  animation: scroll 20s linear infinite; /* speed adjust karne ke liye 20s change karo */
+}
+
+.customer-slider img {
+  width: 150px;
+  height: auto;
+  margin: 0 15px;
+  border-radius: 8px;
+}
+
+/* Infinite scroll animation */
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+</style>
+
+<div class="customer-section">
+  <div class="section-title d-flex flex-column justify-content-center mb-40">
+    <h6 class="subtitle theme-color2 text-center mxw-181px mx-auto wow fadeInUp" 
+        data-wow-delay="0.3s" style="color: #48608c;">
+      Valuable Customers
+    </h6>
+  </div>
+
+  <!-- ✅ Auto Slider -->
+  <div class="customer-slider">
+    <img src="assets/img/a13.jpg" alt="Customer 1">
+    <img src="assets/img/a14.jpg" alt="Customer 2">
+    <img src="assets/img/a15.jpg" alt="Customer 3">
+    <img src="assets/img/a16.jpg" alt="Customer 4">
+    <img src="assets/img/a17.jpg" alt="Customer 5">
+    <img src="assets/img/a18.jpg" alt="Customer 6">
+    <img src="assets/img/a19.jpg" alt="Customer 7">
+    <img src="assets/img/a20.jpg" alt="Customer 8">
+
+    <!-- 🔁 Duplicate images for smooth infinite loop -->
+    <img src="assets/img/a13.jpg" alt="Customer 1">
+    <img src="assets/img/a14.jpg" alt="Customer 2">
+    <img src="assets/img/a15.jpg" alt="Customer 3">
+    <img src="assets/img/a16.jpg" alt="Customer 4">
+    <img src="assets/img/a17.jpg" alt="Customer 5">
+    <img src="assets/img/a18.jpg" alt="Customer 6">
+    <img src="assets/img/a19.jpg" alt="Customer 7">
+    <img src="assets/img/a20.jpg" alt="Customer 8">
+  </div>
+</div>
+
+
 
 
 
@@ -1293,7 +1472,7 @@
                         <div class="copyright-layout">
                            <div class="layout-text wow fadeInUp" data-wow-delay=".3s">
                               <p class="copyright">
-                                 <i class="fal fa-copyright"></i> All Copyright 2024 by <a href="index.html">Star Industries | All Rights Reserved.</a>
+                                 <i class="fal fa-copyright"></i> All Copyright 2025 by <a href="index.html">Star Industries | All Rights Reserved.</a>
                               </p>
                            </div>
                            <div class="layout-link wow fadeInUp" data-wow-delay=".6s">
