@@ -1430,6 +1430,95 @@ padding: 15px 20px;
     max-width: 100%;          /* full width mobile pe */
   }
 }
+/* ✅ Mobile view fix (max-width: 768px) */
+@media (max-width: 768px) {
+
+  /* ✅ Background with Overlay */
+  .quality-policy {
+    position: relative;
+    padding: 40px 15px;
+    border-radius: 12px;
+    color: #fff;
+    overflow: hidden;
+  }
+  .quality-policy .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: 0;
+  }
+  .quality-policy p,
+  .quality-policy .policy-grid,
+  .quality-policy .policy-last-two {
+    position: relative;
+    z-index: 1;
+  }
+
+  /* ✅ First 4 cards in single-column grid */
+  .policy-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* ek ke niche ek */
+    gap: 20px;
+    margin-top: 30px;
+  }
+
+  /* ✅ Last 2 cards ek ke niche ek */
+  .policy-last-two {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin-top: 30px;
+  }
+
+  /* ✅ Policy Cards */
+  .policy-card {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(6px);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    color: #08171f;
+    font-size: 14px;
+    line-height: 1.5;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+    transform: translateY(30px);
+    opacity: 0;
+    animation: fadeUp 0.8s forwards;
+    width: 100%;             /* full width mobile pe */
+    max-width: 100%;
+  }
+
+  /* ✅ Hover Effect */
+  .policy-card:hover {
+    transform: translateY(-10px) scale(1.04);
+    background: rgba(255,255,255,0.25);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    border: 2px solid #48608c;
+    transition: 0.3s ease;
+  }
+
+  /* ✅ Icon Styling */
+  .policy-card .icon {
+    font-size: 45px; /* thoda chota mobile pe */
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  /* ✅ Icon hover effect */
+  .policy-card:hover .icon {
+    transform: rotate(8deg) scale(1.15);
+    transition: transform 0.3s ease-in-out;
+    color: #48608c;
+  }
+
+  /* ✅ Animation Keyframes */
+  @keyframes fadeUp {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
 
 </style>
 
